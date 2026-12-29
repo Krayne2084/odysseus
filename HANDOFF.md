@@ -38,7 +38,7 @@ What does not work, or is not proven:
 
 Uncommitted local work includes search extraction fixes, design-fix messages, and other dirty files. Exact machine paths, process state, and local test-account setup are in the private local handoff.
 
-This handoff is on a docs branch until that PR is merged. `dev` does not contain it yet.
+This public handoff is on `dev`.
 
 ## How to run and test
 
@@ -117,4 +117,4 @@ Do not start these until the owner says go.
 
 ## Last updated
 
-2026-12-28, Cursor docs pass. Public text was trimmed. Machine-specific details live in the private local handoff. Signed-in UI was not reopened in this pass.
+2026-12-28, Cursor docs pass. The public handoff is merged to `dev`. Machine-specific details live in the private local handoff. Signed-in UI was not reopened in this pass.
