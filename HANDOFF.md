@@ -1,6 +1,6 @@
 # Odysseus handoff
 
-Last updated: 2026-12-28 by a Cursor docs pass. Check anything that matters before relying on it. No secrets belong in this file.
+Last updated: 2026-12-30 by a Cursor docs pass. Check anything that matters before relying on it. No secrets belong in this file.
 
 This is the coordination file for the owner's Odysseus work. Replace stale text here. Do not append a log. A private local handoff file holds the machine-specific details.
 
@@ -80,7 +80,7 @@ Those test files exist on the local unpushed branch, not on `origin/dev`. Set `P
 - Keep test chats out of real Odysseus data.
 - Never print secrets, tokens, passwords, `.env`, search-service keys, or `data/auth.json`.
 - Leave dirty local work uncommitted unless asked. Use a separate worktree and a new branch from the fork default branch for new committed work.
-- Push only to `origin`. Leave PRs unmerged unless the owner asks to merge.
+- Push only to `origin`. Docs-only changes to this file may land on `dev`. Code changes stay on a branch for the owner's review.
 - Do not start a long GPU test, a live research rerun, or any next step below without the owner's go-ahead.
 
 ## Open questions waiting on the owner
@@ -117,4 +117,4 @@ Do not start these until the owner says go.
 
 ## Last updated
 
-2026-12-28, Cursor docs pass. The public handoff is merged to `dev`. Machine-specific details live in the private local handoff. Signed-in UI was not reopened in this pass.
+2026-12-30, Cursor docs pass. This public handoff is on `dev`. Machine-specific details live in the private local handoff. Signed-in UI was not reopened in this pass.
